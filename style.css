@@ -1,0 +1,292 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8fc;
+  color: #333;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+.navbar button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #008cba;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.navbar button:hover {
+  background: #005f7f;
+}
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background: #eaf3fc;
+}
+.banner-texto {
+  max-width: 50%;
+}
+.banner-texto h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.banner-texto p {
+  margin-bottom: 20px;
+}
+.banner-texto .btn {
+  padding: 10px 20px;
+  background: #008cba;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.banner-img img {
+  max-width: 300px;
+  border-radius: 8px;
+}
+.livros {
+  padding: 50px;
+  text-align: center;
+}
+.livros h2 {
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+.grid-livros {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 200px;
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.card h3 {
+  margin: 15px 0 10px;
+  font-size: 16px;
+}
+.card .preco {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.card button {
+  padding: 8px 12px;
+  background: #008cba;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.card button:hover {
+  background: #005f7f;
+}
+
+body.escuro {
+  background-color: #212121;
+  color: #fff;
+}
+body.escuro .navbar {
+  background-color: #111;
+  box-shadow: 0 2px 6px rgba(255,255,255,0.1);
+}
+body.escuro .navbar ul li a {
+  color: #fff;
+}
+body.escuro .navbar button {
+  background: #1d95bd;
+  color: #fff;
+}
+body.escuro .navbar button:hover {
+  background: #666;
+}
+
+body.escuro .banner {
+  background: #0f566e;
+}
+body.escuro .banner-texto h2,
+body.escuro .banner-texto p {
+  color: #fff;
+}
+body.escuro .banner-texto .btn {
+  background: #1d95bd;
+  color: #fff;
+}
+body.escuro .banner-texto .btn:hover {
+  background: #666;
+}
+
+body.escuro .card {
+  background: #0f566e;
+  color: #fff;
+}
+body.escuro .card button {
+  background: #1d95bd;
+  color: #fff;
+}
+body.escuro .card button:hover {
+  background: #1d95bd;
+}
+
+.body{
+    background-color: #eaf3fc;
+}
+.carrinho{
+    padding: 100px 100px;
+    text-align: center;
+}
+.carrinho ul{
+    list-style: none;
+}
+
+.carrinho {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+.carrinho h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+#lista-carrinho {
+    list-style: none;
+    padding: 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+#lista-carrinho li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+#lista-carrinho li:last-child {
+    border-bottom: none;
+}
+#lista-carrinho .item-info {
+    font-weight: bold;
+    color: #333;
+}
+#lista-carrinho .item-preco {
+    color: #008cba;
+    font-weight: bold;
+}
+.carrinho p strong {
+    font-size: 1.2em;
+}
+#total {
+    font-size: 1.4em;
+    color: #008cba;
+    font-weight: bold;
+}
+
+section:not(.banner):not(.livros):not(.carrinho) {
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+#enviarBtn {
+    width: 100%;
+    padding: 12px;
+    background: #008cba;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+#enviarBtn:hover {
+    background: #005f7f;
+}
+
+body.escuro .carrinho #lista-carrinho {
+    background-color: #0f566e;
+    border-color: #444;
+}
+body.escuro #lista-carrinho li {
+    border-bottom: 1px solid #282828;
+}
+body.escuro #lista-carrinho .item-info {
+    color: #fff;
+}
+body.escuro section:not(.banner):not(.livros):not(.carrinho) {
+    background-color: #0f566e;
+    box-shadow: 0 2px 8px rgba(255,255,255,0.1);
+}
+body.escuro input[type="text"],
+body.escuro input[type="email"],
+body.escuro textarea {
+    background-color: #1d95bd;
+    border-color: #1d95bd;
+    color: #fff;
+}
+body.escuro #enviarBtn {
+    background: #1d95bd;
+}
+body.escuro #enviarBtn:hover {
+    background: #666;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="tema.js" defer></script>
+    <script src="carrinho.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Livraria</div>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="carrinho.html">Carrinho</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <button onclick="claro()" type="button">Tema Claro</button>
+        <button onclick="escuro()" type="button">Tema Escuro</button>
+      </ul>
+    </nav>
+  </header>
+  <section class="banner">
+    <div class="banner-texto">
+      <h2>Livro mais vendido</h2>
+      <p>Mais de 4000 avaliações<br>
+        Livro sobre a importância da amizade, do amor, da responsabilidade e da perda.</p>
+        <p class="preco">R$ 50,00</p>
+      <button class="btn" onclick="adicionarCarrinho('Pequeno Príncipe', 50)">Adicionar ao Carrinho</button>
+    </div>
+    <div class="banner-img">
+      <img src="pequenoP.webp" alt="Pequeno Príncipe">
+    </div>
+  </section>
+
+  <section class="livros">
+    <h2>Meus Livros</h2>
+    <div class="grid-livros">
+      <div class="card">
+        <img src="alquimista.jpeg" alt="Alquimista">
+        <h3>Alquimista</h3>
+        <p class="preco">R$ 40,00</p>
+        <button onclick="adicionarCarrinho('Alquimista', 40)">Adicionar ao Carrinho</button>
+      </div>
+      <div class="card">
+        <img src="senhorAneis.jpg" alt="O senhor dos Anéis">
+        <h3>O senhor dos Anéis</h3>
+        <p class="preco">R$ 75,00</p>
+        <button onclick="adicionarCarrinho('O senhor dos Anéis', 75)">Adicionar ao Carrinho</button>
+      </div>
+      <div class="card">
+        <img src="capitaes.jpg" alt="Capitães de Areia">
+        <h3>Capitães de Areia</h3>
+        <p class="preco">R$ 189,00</p>
+        <button onclick="adicionarCarrinho('Capitães de Areia', 189)">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

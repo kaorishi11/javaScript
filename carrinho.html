@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tema.js" defer></script>
+  <script src="carrinho.js" defer></script>
+</head>
+<body class="body">
+  <header>
+        <nav class="navbar">
+            <h1 class="logo">Livraria</h1>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <button onclick="claro()" type="button">Tema Claro</button>
+                <button onclick="escuro()" type="button">Tema Escuro</button>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="carrinho">
+        <h2>Itens no Carrinho</h2>
+        <ul id="lista-carrinho"></ul>
+        <p><strong>Total:</strong> R$ <span id="total">0</span></p>
+    </section>
+</body>
+</html>
